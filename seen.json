@@ -1,6 +1,5 @@
 {
   "N26": [
-    "greenhouse-n26-7996650",
     "greenhouse-n26-8355849",
     "greenhouse-n26-8416464"
   ],
@@ -18,6 +17,7 @@
     "greenhouse-adyen-8244728",
     "greenhouse-adyen-8281712",
     "greenhouse-adyen-8302785",
+    "greenhouse-adyen-8302822",
     "greenhouse-adyen-8411308"
   ],
   "Mollie": [
@@ -40,10 +40,8 @@
     "greenhouse-dept-7983372",
     "greenhouse-dept-8028337",
     "greenhouse-dept-8110118",
-    "greenhouse-dept-8245374",
     "greenhouse-dept-8264339",
     "greenhouse-dept-8329421",
-    "greenhouse-dept-8353538",
     "greenhouse-dept-8355282",
     "greenhouse-dept-8365796",
     "greenhouse-dept-8399940",
@@ -76,7 +74,8 @@
   "Ostrom": [],
   "AutoScout24": [
     "greenhouse-autoscout24-7753084003",
-    "greenhouse-autoscout24-8218235003"
+    "greenhouse-autoscout24-8218235003",
+    "greenhouse-autoscout24-8219135003"
   ],
   "Scout24": [],
   "Atolls": [],
