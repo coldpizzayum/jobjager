@@ -4,7 +4,9 @@
   "SumUp": [],
   "Adyen": [
     "greenhouse-adyen-7862254",
+    "greenhouse-adyen-8045285",
     "greenhouse-adyen-8045868",
+    "greenhouse-adyen-8227082",
     "greenhouse-adyen-8242349",
     "greenhouse-adyen-8244728",
     "greenhouse-adyen-8281712",
@@ -28,7 +30,6 @@
   "DEPT": [
     "greenhouse-dept-7457958",
     "greenhouse-dept-7983372",
-    "greenhouse-dept-8110118",
     "greenhouse-dept-8264339",
     "greenhouse-dept-8329421",
     "greenhouse-dept-8355282",
@@ -118,7 +119,8 @@
   "Delivery Hero": [
     "smartrecruiters-DeliveryHero-744000161755797",
     "smartrecruiters-DeliveryHero-744000165954587",
-    "smartrecruiters-DeliveryHero-744000166381394"
+    "smartrecruiters-DeliveryHero-744000166381394",
+    "smartrecruiters-DeliveryHero-744000166606681"
   ],
   "Omio": [],
   "SIXT": [
