@@ -4,7 +4,6 @@
   "SumUp": [],
   "Adyen": [
     "greenhouse-adyen-7862254",
-    "greenhouse-adyen-8045868",
     "greenhouse-adyen-8281712",
     "greenhouse-adyen-8302785",
     "greenhouse-adyen-8396282",
@@ -35,7 +34,9 @@
     "greenhouse-dept-8405626",
     "greenhouse-dept-8442305",
     "greenhouse-dept-8446242",
-    "greenhouse-dept-8474091"
+    "greenhouse-dept-8474091",
+    "greenhouse-dept-8500528",
+    "greenhouse-dept-8500570"
   ],
   "bol": [],
   "Databricks": [
@@ -68,7 +69,6 @@
     "greenhouse-nebius-4828131101",
     "greenhouse-nebius-4850132101",
     "greenhouse-nebius-4897805101",
-    "greenhouse-nebius-4907634101",
     "greenhouse-nebius-4921994101",
     "greenhouse-nebius-4970709101",
     "greenhouse-nebius-4971190101",
@@ -110,7 +110,6 @@
   ],
   "Bosch Digital": [],
   "Delivery Hero": [
-    "smartrecruiters-DeliveryHero-744000165954587",
     "smartrecruiters-DeliveryHero-744000166381394",
     "smartrecruiters-DeliveryHero-744000166606681",
     "smartrecruiters-DeliveryHero-744000167601773"
