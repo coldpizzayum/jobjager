@@ -5,10 +5,8 @@
   "Adyen": [
     "greenhouse-adyen-7862254",
     "greenhouse-adyen-8281712",
-    "greenhouse-adyen-8302785",
     "greenhouse-adyen-8396282",
     "greenhouse-adyen-8411308",
-    "greenhouse-adyen-8471167",
     "greenhouse-adyen-8476636"
   ],
   "Mollie": [
@@ -17,8 +15,7 @@
   "Bitvavo": [],
   "Mondu": [],
   "Bitpanda": [
-    "greenhouse-bitpanda-5009824101",
-    "greenhouse-bitpanda-5027200101",
+    "greenhouse-bitpanda-5047568101",
     "greenhouse-bitpanda-5059998101"
   ],
   "Staffbase": [
@@ -28,15 +25,24 @@
     "greenhouse-dept-7983372",
     "greenhouse-dept-8264339",
     "greenhouse-dept-8329421",
-    "greenhouse-dept-8365796",
     "greenhouse-dept-8399940",
     "greenhouse-dept-8405602",
     "greenhouse-dept-8405626",
     "greenhouse-dept-8442305",
     "greenhouse-dept-8446242",
     "greenhouse-dept-8474091",
-    "greenhouse-dept-8500528",
-    "greenhouse-dept-8500570"
+    "greenhouse-dept-8500581",
+    "greenhouse-dept-8500613",
+    "greenhouse-dept-8500635",
+    "greenhouse-dept-8500658",
+    "greenhouse-dept-8500798",
+    "greenhouse-dept-8501014",
+    "greenhouse-dept-8501292",
+    "greenhouse-dept-8501334",
+    "greenhouse-dept-8501364",
+    "greenhouse-dept-8501477",
+    "greenhouse-dept-8501497",
+    "greenhouse-dept-8501569"
   ],
   "bol": [],
   "Databricks": [
