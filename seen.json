@@ -5,7 +5,8 @@
   "Adyen": [
     "greenhouse-adyen-7862254",
     "greenhouse-adyen-8045868",
-    "greenhouse-adyen-8302822"
+    "greenhouse-adyen-8302822",
+    "greenhouse-adyen-8396282"
   ],
   "Mollie": [
     "ashby-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd"
@@ -34,7 +35,6 @@
     "greenhouse-dept-8500798",
     "greenhouse-dept-8501014",
     "greenhouse-dept-8501292",
-    "greenhouse-dept-8501334",
     "greenhouse-dept-8501364",
     "greenhouse-dept-8501477",
     "greenhouse-dept-8501497",
@@ -116,7 +116,8 @@
   "Delivery Hero": [
     "smartrecruiters-DeliveryHero-744000166381394",
     "smartrecruiters-DeliveryHero-744000166606681",
-    "smartrecruiters-DeliveryHero-744000167601773"
+    "smartrecruiters-DeliveryHero-744000167601773",
+    "smartrecruiters-DeliveryHero-744000168529781"
   ],
   "Omio": [],
   "SIXT": [
@@ -124,7 +125,6 @@
     "smartrecruiters-SIXT-744000160151799",
     "smartrecruiters-SIXT-744000160198029",
     "smartrecruiters-SIXT-744000161802034",
-    "smartrecruiters-SIXT-744000163245619",
     "smartrecruiters-SIXT-744000166454459"
   ]
 }
