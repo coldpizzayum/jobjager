@@ -3,7 +3,6 @@
   "Trade Republic": [],
   "SumUp": [],
   "Adyen": [
-    "greenhouse-adyen-7862254",
     "greenhouse-adyen-8045868",
     "greenhouse-adyen-8302822",
     "greenhouse-adyen-8396282"
@@ -38,7 +37,9 @@
     "greenhouse-dept-8501364",
     "greenhouse-dept-8501477",
     "greenhouse-dept-8501497",
-    "greenhouse-dept-8501569"
+    "greenhouse-dept-8501569",
+    "greenhouse-dept-8506583",
+    "greenhouse-dept-8506667"
   ],
   "bol": [],
   "Databricks": [
