@@ -4,7 +4,10 @@
   "SumUp": [],
   "Adyen": [
     "greenhouse-adyen-8045868",
-    "greenhouse-adyen-8302822"
+    "greenhouse-adyen-8281712",
+    "greenhouse-adyen-8302822",
+    "greenhouse-adyen-8396282",
+    "greenhouse-adyen-8476636"
   ],
   "Mollie": [
     "ashby-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd"
@@ -27,7 +30,6 @@
     "greenhouse-dept-8446242",
     "greenhouse-dept-8474091",
     "greenhouse-dept-8500581",
-    "greenhouse-dept-8500613",
     "greenhouse-dept-8500635",
     "greenhouse-dept-8500658",
     "greenhouse-dept-8500798",
@@ -115,7 +117,6 @@
   "Bosch Digital": [],
   "Delivery Hero": [
     "smartrecruiters-DeliveryHero-744000166381394",
-    "smartrecruiters-DeliveryHero-744000166606681",
     "smartrecruiters-DeliveryHero-744000167601773",
     "smartrecruiters-DeliveryHero-744000168529781"
   ],
